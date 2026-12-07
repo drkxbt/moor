@@ -23,4 +23,4 @@ Source brief: `docs/spec/master-spec.md`.
 
 ## Open
 - Licence for the code.
-- Whether the GitHub repository is public or private. The master spec contains the internal fee schedule.
+- GitHub: public at https://github.com/drkxbt/moor (owner, 2026-12-07); the master spec with its fee schedule is public.
