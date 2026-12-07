@@ -19,6 +19,11 @@ its tests and security reviews have passed, and each deliverable records its own
   brief for everything that follows.
 - [docs/STATE.md](docs/STATE.md): current state, decisions and next steps.
 - [docs/adr/](docs/adr/): architecture decision records.
+- [docs/protocol/specification.md](docs/protocol/specification.md): protocol specification (draft).
+- [docs/security/threat-model.md](docs/security/threat-model.md) and
+  [docs/security/assumptions.md](docs/security/assumptions.md): threat model and trust assumptions (drafts).
+- [docs/engineering/roadmap.md](docs/engineering/roadmap.md): implementation roadmap.
+- [docs/research/](docs/research/): background research with sources.
 
 ## Layout
 
